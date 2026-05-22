@@ -1,0 +1,26 @@
+project:
+  name: "variant04_regression"
+  seed: 42
+  run_id_mode: "timestamp"   # timestamp | fixed
+  run_id: "run_local"
+
+data:
+  input_csv: "data/raw/variant04.csv"
+  target: "salary"
+  num_cols: ["age", "experience", "hours_week"]
+  cat_cols: ["education", "city"]
+  test_size: 0.2
+
+model:
+  task: "regression"
+  name: "linreg"             # linreg | rf
+  params:
+    n_estimators: 200
+    max_depth: null
+
+output:
+  artifacts_dir: "artifacts"
+  logs_dir: "logs"
+  save_predictions: true
+  save_model: true
+  save_report: true

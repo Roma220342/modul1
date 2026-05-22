@@ -1,0 +1,25 @@
+2026-05-22 14:21:50,668 | INFO | ============================================================
+2026-05-22 14:21:50,670 | INFO | Run ID  : 20260522_142150
+2026-05-22 14:21:50,676 | INFO | Python  : 3.12.3 | Linux-6.18.5-x86_64-with-glibc2.39
+2026-05-22 14:21:50,676 | INFO | Config  : configs/config.yaml
+2026-05-22 14:21:50,676 | INFO | Log     : logs/run_20260522_142150.log
+2026-05-22 14:21:50,676 | INFO | Seed    : 42
+2026-05-22 14:21:50,676 | INFO | Task    : regression | Model: linreg
+2026-05-22 14:21:50,676 | INFO | Target  : salary
+2026-05-22 14:21:50,676 | INFO | STAGE load
+2026-05-22 14:21:50,681 | INFO | Loaded  : 500 rows × 6 cols from 'data/raw/variant04.csv'
+2026-05-22 14:21:50,683 | INFO | Deduplication: 500 → 500 rows
+2026-05-22 14:21:50,684 | INFO | STAGE split
+2026-05-22 14:21:50,687 | INFO | Train size: 400 | Test size: 100
+2026-05-22 14:21:50,687 | INFO | STAGE train
+2026-05-22 14:21:50,701 | INFO | Model trained.
+2026-05-22 14:21:50,701 | INFO | STAGE evaluate
+2026-05-22 14:21:50,708 | INFO | Metrics : {'mae': 3430.195231647223, 'rmse': 4209.931005213629, 'r2': 0.930300574956208}
+2026-05-22 14:21:50,708 | INFO | STAGE residuals plot  [Variant 04 feature]
+2026-05-22 14:21:51,073 | INFO | Residuals plot saved → artifacts/run_20260522_142150/reports/residuals.png
+2026-05-22 14:21:51,076 | INFO | Model saved → artifacts/run_20260522_142150/models/model.joblib
+2026-05-22 14:21:51,076 | INFO | Metrics saved → artifacts/run_20260522_142150/metrics/metrics.json
+2026-05-22 14:21:51,079 | INFO | Predictions saved → artifacts/run_20260522_142150/predictions/predictions.csv
+2026-05-22 14:21:51,079 | INFO | Report saved → artifacts/run_20260522_142150/reports/report.md
+2026-05-22 14:21:51,080 | INFO | All artifacts in: artifacts/run_20260522_142150
+2026-05-22 14:21:51,080 | INFO | ============================================================
